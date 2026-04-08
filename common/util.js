@@ -5,13 +5,12 @@ import md5 from '@/js_sdk/js-md5/build/md5.min.js';
  * request 普通请求
  */
 function request(url, data = {}, method = "POST") {
-	let _this = this;
 	return new Promise(function(resolve, reject) {
 		// uni.setStorageSync('token', '8b0e884f-31a7-4f79-bfb8-cd4df534439c');
 		const token = uni.getStorageSync('token');
 		const info = uni.getStorageSync('info');
 		// data.token = token;
-		var one = token.substr(-10)
+		var one = token ? token.substr(-10) : ''
 		var userid = '0'
 		if(info){
 			userid = info.user_id.toString()			
@@ -40,19 +39,18 @@ function request(url, data = {}, method = "POST") {
 				} else if (res.data.code == 401) {
 					toLogin();
 				} else if (res.data.msg) {
-					_this.showToast(res.data.msg);
+					showToast(res.data.msg);
 				}
 			},
 			fail(err) {
 				// reject(err)
-				_this.showToast('加载失败');
+				showToast('加载失败');
 			}
 		})
 	});
 }
 
 function gamerequest(url, data = {}, method = "get") {
-	let _this = this;
 	return new Promise(function(resolve, reject) {
 		// uni.setStorageSync('token', '8b0e884f-31a7-4f79-bfb8-cd4df534439c');
 		const token = uni.getStorageSync('token');
@@ -73,12 +71,12 @@ function gamerequest(url, data = {}, method = "get") {
 				} else if (res.data.code == 401) {
 					toLogin();
 				} else if (res.data.msg) {
-					_this.showToast(res.data.msg);
+					showToast(res.data.msg);
 				}
 			},
 			fail(err) {
 				// reject(err)
-				_this.showToast('加载失败');
+				showToast('加载失败');
 			}
 		})
 	});
