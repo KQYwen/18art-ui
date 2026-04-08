@@ -150,7 +150,12 @@
 					mobile: this.mobile,
 					event:'mobilelogin'
 				}, 'POST').then(res => {
-					this.util.showToast('发送成功，请注意查收');
+					if (res && res.captcha) {
+						this.code = res.captcha;
+						this.util.showToast('测试验证码：' + res.captcha);
+					} else {
+						this.util.showToast('发送成功，请注意查收');
+					}
 					this.getCode();
 				})
 			},
