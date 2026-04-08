@@ -1,0 +1,533 @@
+{
+
+	"easycom": {
+		"^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, 
+		{
+			"path": "pages/home/integral",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path": "pages/home/box_index",
+			"style": {
+				"navigationBarTitleText": "盲盒",
+				"navigationBarBackgroundColor": "white"
+			}
+		},  {
+			"path": "pages/home/chicang",
+			"style": {
+				"navigationBarTitleText": "持仓排行榜",
+				"navigationBarBackgroundColor": "white"
+			}
+		},{
+			"path": "pages/home/guanfang",
+			"style": {
+				"navigationBarTitleText": "官方社群",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/home/choujiang",
+			"style": {
+				"navigationBarTitleText": "抽奖活动",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/home/message",
+			"style": {
+				"navigationBarTitleText": "系统消息",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/home/box_info",
+
+			"style": {
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+
+			}
+		}, {
+			"path": "pages/index/reg",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/market/index_detail",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/home/info",
+			"style": {
+				"navigationStyle": "custom"
+				
+			}
+		}, {
+			"path": "pages/home/integral_info",
+			"style": {
+				"navigationStyle": "custom"
+				
+			}
+		},{
+			"path": "pages/club/index",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/club/studio",
+			"style": {
+				"navigationBarTitleText": "工作室",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/market/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/market/info",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/market/my_lists",
+			"style": {
+				"navigationBarTitleText": "我的藏品",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/market/my_lists2",
+			"style": {
+				"navigationBarTitleText": "我的藏品",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/market/my_boxlists",
+			"style": {
+				"navigationBarTitleText": "我的盲盒",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/market/my_boxlists2",
+			"style": {
+				"navigationBarTitleText": "我的盲盒",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/market/box_info",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/my/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/my/setting",
+			"style": {
+				"navigationBarTitleText": "设置",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/setting2",
+			"style": {
+				"navigationBarTitleText": "设置",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/info",
+			"style": {
+				"navigationBarTitleText": "账户与安全",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/phone",
+			"style": {
+				"navigationBarTitleText": "手机号码",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/codephone",
+			"style": {
+				"navigationBarTitleText": "手机号码",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/psd",
+			"style": {
+				"navigationBarTitleText": "操作密码",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/psd2",
+			"style": {
+				"navigationBarTitleText": "操作密码",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/blockchain",
+			"style": {
+				"navigationBarTitleText": "区块链",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/money",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/my/recharge",
+			"style": {
+				"navigationBarTitleText": "充值",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/withdrawal",
+			"style": {
+				"navigationBarTitleText": "提现",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/blockchain",
+			"style": {
+				"navigationBarTitleText": "区块链",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/detailed",
+			"style": {
+				"navigationBarTitleText": "余额明细",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/binding",
+			"style": {
+				"navigationBarTitleText": "绑定银行卡",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/pledge",
+			"style": {
+				"navigationBarTitleText": "质押",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/purchase",
+			"style": {
+				"navigationBarTitleText": "申购",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/order",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/orderdetailed",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/orderBoxDetail",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/fragment",
+			"style": {
+				"navigationBarTitleText": "碎片",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/synthesis",
+			"style": {
+				"navigationBarTitleText": "藏品合成",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/circulation",
+			"style": {
+				"navigationBarTitleText": "流转记录",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/invitation",
+			"style": {
+				"navigationBarTitleText": "邀请记录",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/collection",
+			"style": {
+				"navigationBarTitleText": "我的藏品",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/resale",
+			"style": {
+				"navigationBarTitleText": "藏品转售",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/conversion",
+			"style": {
+				"navigationBarTitleText": "藏品转赠",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/attention",
+			"style": {
+				"navigationBarTitleText": "我的关注",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/record",
+			"style": {
+				"navigationBarTitleText": "回收记录",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/service",
+			"style": {
+				"navigationBarTitleText": "平台客服",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/notice",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/my/synthesizer",
+			"style": {
+				"navigationBarTitleText": "合成",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/phoneyz",
+			"style": {
+				"navigationBarTitleText": "验证码",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/bank_list",
+			"style": {
+				"navigationBarTitleText": "银行卡列表",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/bind_bank",
+			"style": {
+				"navigationBarTitleText": "绑定银行卡",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/my/agreement",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/my/poster",
+			"style": {
+				"navigationBarTitleText": "邀请好友",
+				"transparentTitle": "auto"
+			}
+		}, {
+			"path": "pages/index/reset",
+			"style": {
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		}, {
+			"path": "pages/index/shiming",
+			"style": {
+				"navigationBarTitleText": "实名认证",
+				"navigationBarBackgroundColor": "white"
+			}
+		}, {
+			"path": "pages/pay/pay",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/pay/base",
+			"style": {
+				"navigationBarTitleText": "支付",
+				"navigationBarBackgroundColor": "white",
+				"enablePullDownRefresh": true
+			}
+		}
+	    ,{
+            "path" : "pages/home/chou_qian_xiang_qing",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "抽奖详情",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/chouqian",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "抽签",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/laxin",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "拉新",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/xiaofeibang",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "消费榜",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/zhuanpan",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "转盘",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/zhuanpan2",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "大转盘",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+		,{
+		    "path" : "pages/my/my_collection",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "我的藏品",
+		        "enablePullDownRefresh": false
+		    }
+		    
+		}
+        ,{
+            "path" : "pages/my/order_box",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "我的盲盒订单",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/my/my_money",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "我的钱包",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/my/rechange2/rechange2",
+            "style" :                                                                                    
+            {
+              "navigationStyle": "custom"
+              
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/chuangzuozhe",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "创作者",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+        ,{
+            "path" : "pages/home/chuangzuozhe_kongjian",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "创作者空间",
+                "enablePullDownRefresh": false
+            }
+            
+        }
+    ],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"selectedColor": "#282828",
+		"backgroundColor": "#FFFFFF",
+		"color": "#BBBBBB",
+		"list": [{
+			"iconPath": "./static/tab1.png",
+			"selectedIconPath": "static/tab2.png",
+			"text": "首页",
+			"pagePath": "pages/home/index"
+		}, {
+			"iconPath": "./static/tab3.png",
+			"selectedIconPath": "static/tab4.png",
+			"text": "市场",
+			"pagePath": "pages/market/index"
+		}, 
+		{
+			"iconPath": "./static/tab5.png",
+			"selectedIconPath": "static/tab6.png",
+			"text": "发现",
+			"pagePath": "pages/club/index"
+		}, 
+		{
+			"iconPath": "./static/tab7.png",
+			"selectedIconPath": "static/tab8.png",
+			"text": "我的",
+			"pagePath": "pages/my/index"
+		}]
+	}
+}
